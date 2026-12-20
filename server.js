@@ -554,3 +554,5 @@ setInterval(() => {
 }, 30000);
 
 server.listen(PORT, () => console.log('غرباء شغّال على المنفذ ' + PORT));
+
+require('./extras')({ server, wss, PAGE, send, BANK });
